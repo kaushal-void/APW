@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>Book Archive</title>
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  color: white;
+  margin: 0;
+  padding: 20px;
+
+  background-image: url("Resource/Render4k.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h2{
+  text-align: center;
+}
+
+/* panel behind table */
+.panel{
+  width: 95%;
+  margin: auto;
+  background: rgba(0,0,0,0.80);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td{
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+th{
+  background-color: #222;
+  color: #00ffff;
+}
+
+tr:nth-child(even){
+  background-color: #1a1a1a;
+}
+
+img{
+  width: 80px;
+  border-radius: 6px;
+}
+
+button{
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #00bcd4;
+  color: black;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: #00e5ff;
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="brand">BOOK ARCHIVE</div>
+
+  <div class="menu">
+    <button>Home</button>
+    <button>Library</button>
+    <button>Downloads</button>
+    <button>About</button>
+    <button>Register/Login</button>
+  </div>
+</header>
+
+<h2>Book Archive</h2>
+
+<div class="panel">
+<table>
+<tr>
+<th>Name</th>
+<th>Cover</th>
+<th>Genre</th>
+<th>Author</th>
+<th>Release</th>
+<th>Volumes/Chapters</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Berserk</td>
+<td><img src="Resource/lab1bs.jpg"></td>
+<td>Dark Fantasy</td>
+<td>Kentaro Miura</td>
+<td>1989</td>
+<td>41 Volumes / 370+</td>
+<td>Ongoing</td>
+<td><button>Read</button></td>
+</tr>
+
+<tr>
+<td>Naruto</td>
+<td><img src="Resource/narutocovertankobon1.jpg"></td>
+<td>Action</td>
+<td>Masashi Kishimoto</td>
+<td>1999</td>
+<td>72 Volumes / 700</td>
+<td>Completed</td>
+<td><button>Read</button></td>
+</tr>
+
+<tr>
+<td>One Piece</td>
+<td><img src="Resource/one-piece-volume-113-cover-finalized-v0-lei0apulo6wf1.jpg"></td>
+<td>Adventure</td>
+<td>Eiichiro Oda</td>
+<td>1997</td>
+<td>107 Volumes / 1168</td>
+<td>Ongoing</td>
+<td><button>Read</button></td>
+</tr>
+
+<tr>
+<td>Vagabond</td>
+<td><img src="Resource/41att4N9iSL.jpg"></td>
+<td>Action</td>
+<td>Takehiko Inoue</td>
+<td>1998</td>
+<td>38 Volumes / 327</td>
+<td>Completed</td>
+<td><button>Read</button></td>
+</tr>
+
+<tr>
+<td>Vinland Saga</td>
+<td><img src="Resource/Vinland.jpg"></td>
+<td>Drama</td>
+<td>Makoto Yukimura</td>
+<td>2005</td>
+<td>25 Volumes / 220</td>
+<td>Ongoing</td>
+<td><button>Read</button></td>
+</tr>
+
+<tr>
+<td>Dr. Stone</td>
+<td><img src="Resource/DrStone.jpg"></td>
+<td>Sci-Fi</td>
+<td>Inagaki & Boichi</td>
+<td>2017</td>
+<td>26 Volumes / 232</td>
+<td>Completed</td>
+<td><button>Read</button></td>
+</tr>
+
+</table>
+</div>
+
+</body>
+</html>
