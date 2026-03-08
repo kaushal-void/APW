@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>QUIZ CODEX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Math Quiz</h1>
+
+<div class="container">
+
+<div class="left">
+<h3>Questions</h3>
+
+<div>
+<button onclick="goToQuestion(0)">Q1</button>
+<button onclick="goToQuestion(1)">Q2</button>
+<button onclick="goToQuestion(2)">Q3</button>
+<button onclick="goToQuestion(3)">Q4</button>
+</div>
+
+</div>
+
+
+<!-- CENTER PANEL -->
+<div class="center">
+
+<h2 id="question">Question </h2>
+
+<input type="text" id="answerBox" placeholder="Enter answer">
+
+<div class="numpad">
+
+<button onclick="addNumber(1)">1</button>
+<button onclick="addNumber(2)">2</button>
+<button onclick="addNumber(3)">3</button>
+
+<button onclick="addNumber(4)">4</button>
+<button onclick="addNumber(5)">5</button>
+<button onclick="addNumber(6)">6</button>
+
+<button onclick="addNumber(7)">7</button>
+<button onclick="addNumber(8)">8</button>
+<button onclick="addNumber(9)">9</button>
+
+<button onclick="clearAnswer()">C</button>
+<button onclick="addNumber(0)">0</button>
+<button onclick="submitAnswer()">✓</button>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT PANEL -->
+<div class="right">
+
+<h3>Timer</h3>
+<p id="timer">60</p>
+
+<h3>Score</h3>
+<p id="score">0</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

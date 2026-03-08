@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Codex</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      ..background-image: url("res/Render4k.png");
+      background-size: cover;
+      background-position: center;
+    }
+    .container {
+      display: flex;
+      justify-content: space-between;
+    }
+    .left, .center, .right {
+      border: 1px solid #ccc;
+      padding: 15px;
+      width: 30%;
+    }
+    .center {
+      text-align: center;
+    }
+    .numpad button {
+      width: 50px;
+      height: 50px;
+      margin: 5px;
+      font-size: 18px;
+    }
+    .question-buttons button {
+      display: block;
+      margin: 10px 0;
+      width: 100%;
+    }
+    .score-timer {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Quiz Codex</h1>
+
+  <div class="container">
+    <div class="left">
+      <h3>Questions</h3>
+      <div class="question-buttons">
+        <button onclick="loadQ(1)">Q1</button>
+        <button onclick="loadQ(2)">Q2</button>
+        <button onclick="loadQ(3)">Q3</button>
+        <button onclick="loadQ(4)">Q4</button>
+      </div>
+    </div>
+
+    <div class="center">
+      <h2>Question</h2>
+      <p id="q"></p>
+      <input type="text" id="ans" placeholder="Enter answer">
+
+      <h3>Numpad</h3>
+      <div class="numpad">
+        <button onclick="addNum(1)">1</button>
+        <button onclick="addNum(2)">2</button>
+        <button onclick="addNum(3)">3</button><br>
+        <button onclick="addNum(4)">4</button>
+        <button onclick="addNum(5)">5</button>
+        <button onclick="addNum(6)">6</button><br>
+        <button onclick="addNum(7)">7</button>
+        <button onclick="addNum(8)">8</button>
+        <button onclick="addNum(9)">9</button><br>
+        <button onclick="clrAns()">C</button>
+        <button onclick="addNum(0)">0</button>
+        <button onclick="chkAns()">✅</button>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="score-timer">
+        <h3>Timer</h3>
+        <p id="t">60</p>
+        <h3>Score</h3>
+        <p id="s">0</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let cor = 0, incor = 0, scr = 0;
+
+    const qs = {
+      1: { txt: "3 + 9 =", ans: "12" },
+      2: { txt: "9 - 3 =", ans: "6" },
+      3: { txt: "3 * 9 =", ans: "27" },
+      4: { txt: "9 / 3 =", ans: "3" }
+    };
+
+    let curAns = "";
+
+    function loadQ(n) {
+      document.getElementById("q").innerText = qs[n].txt;
+      document.getElementById("ans").value = "";
+      curAns = qs[n].ans;
+    }
+
+    function addNum(n) {
+      document.getElementById("ans").value += n;
+    }
+
+    function clrAns() {
+      document.getElementById("ans").value = "";
+    }
+
+    function chkAns() {
+      let userAns = document.getElementById("ans").value;
+      if (userAns === curAns) {
+        cor++;
+        scr++;
+      } else {
+        incor++;
+      }
+      document.getElementById("s").innerText = scr;
+    }
+  </script>
+
+</body>
+</html>

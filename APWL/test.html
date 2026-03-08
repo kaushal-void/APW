@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Math Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: black;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 40px;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .question {
+      font-size: 24px;
+      margin: 20px 0;
+    }
+    .answer-box {
+      font-size: 28px;
+      min-height: 40px;
+      margin: 20px 0;
+      padding: 10px;
+      border: 1px solid lightblue;
+      border-radius: 6px;
+      display: inline-block;
+      background-color: black;
+    }
+    .keypad {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      gap: 15px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    button {
+      padding: 20px;
+      font-size: 20px;
+      border: none;
+      border-radius: 6px;
+      background-color: steelblue;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: lightgray;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <h1>Math Quiz</h1>
+  <p class="question">What is 9 × 6?</p>
+  <div class="answer-box" id="answer"></div>
+  <div class="keypad">
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button>0</button>
+    <button>←</button>
+    <button>✔</button>
+  </div>
+</body>
+</html>
