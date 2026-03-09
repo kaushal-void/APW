@@ -21,7 +21,7 @@ h2{
 .panel{
   width: 95%;
   margin: auto;
-  background:  rgba(0,0,0,0.80);
+  background: rgba(0,0,0,0.80);
   padding: 20px;
   border-radius: 10px;
 }
@@ -63,7 +63,7 @@ button:hover{
   background-color: #00e5ff;
 }
 
-#confirmation {
+#confirmation{
   display: none;
   color: #00ffff;
   font-weight: bold;
@@ -77,12 +77,10 @@ button:hover{
 <header class="topbar">
   <div class="brand">BOOK ARCHIVE</div>
   <div class="menu">
-    <button onclick="location.href='../1. Library MGT System/V4.html'">
-    Home
-    </button>
+    <button onclick="location.href='../1. Library MGT System/V4.html'">Home</button>
     <button>Library</button>
     <button>Downloads</button>
-    <button>About</button>
+    <button onclick="location.href='v1.html'">About</button>
     <button>Register/Login</button>
   </div>
 </header>
@@ -90,7 +88,6 @@ button:hover{
 <h2>Feedback Form</h2>
 
 <div class="panel">
-  
   <form id="feedbackForm">
     <label for="name">Your Name:</label>
     <input type="text" id="name" name="name" placeholder="Enter your name">
@@ -116,15 +113,13 @@ button:hover{
     <button type="submit">Submit Feedback</button>
   </form>
 
-  
   <div id="confirmation">✅ Thank you for your feedback!</div>
 </div>
-
 
 <script>
 document.getElementById("feedbackForm").addEventListener("submit", function(event){
   event.preventDefault();
-  document.getElementById("confirmation").style.display = "block"; 
+  document.getElementById("confirmation").style.display = "block";
 });
 </script>
 
